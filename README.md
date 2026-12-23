@@ -92,5 +92,4 @@ program stops with a message.
 
 ## Use of AI
 Parts of this code were written with an AI assistant (Claude, Anthropic) from my
-specifications; the approach, the input and output formats and the greedy heuristic
-are my own.
+specifications. For further details please read the last section of "Filling Line Scheduling - Solution Overview.docx"
