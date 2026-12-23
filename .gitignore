@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated results
+*_output_*.xlsx
+
+# Excel lock files
+~$*
+
+# Packages for sending
+dist/

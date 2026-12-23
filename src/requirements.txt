@@ -1,0 +1,4 @@
+# Dependencies of the browser version (Streamlit Community Cloud reads this file first)
+streamlit>=1.40
+openpyxl>=3.1
+ortools>=9.12

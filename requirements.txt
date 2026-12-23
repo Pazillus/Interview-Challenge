@@ -1,0 +1,2 @@
+openpyxl        # read and write Excel files
+ortools         # solver "CP-SAT" (without ortools only the greedy solvers run)
